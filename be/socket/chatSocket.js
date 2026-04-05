@@ -3,7 +3,7 @@ import { addUser, getUser, removeUser } from "../utils/users.js";
 const setupChatSocket=(io)=> {
 
   io.on("connection", (socket) => {
-    console.log("User connected:", socket.id);
+    console.log("User connected [socket_ID]:", socket.id);
     socket.on("join", (username) => {
       const user = addUser(socket.id, username);
       if (!user) {

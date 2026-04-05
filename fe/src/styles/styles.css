@@ -40,26 +40,31 @@ body {
   border: 1px solid #ddd;
   padding: 10px;
   margin-bottom: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
 
 .message {
-  margin-bottom: 10px;
   align-self: flex-start;
   word-wrap: break-word;
   overflow-wrap: break-word;
+  max-width: 75%;
 }
 
 .message.own {
-  /* text-align: right; */
-  align-self:flex-end;
-  word-wrap: break-word;
-    align-self: flex-end;
-
-
+  align-self: flex-end;
 }
 
 .message p {
-  margin: 5px 0;
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #f1f1f1;
+}
+
+.message.own p {
+  background: #dcf8c6;
 }
 
 .input-box {

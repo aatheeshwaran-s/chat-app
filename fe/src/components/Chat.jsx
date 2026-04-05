@@ -42,9 +42,9 @@ import "../styles/styles.css";
 
     return(
         <div className="chat-container">
-            {messages.map((msg,index)=>(
-                <Message key={index} msg={msg} currentUser={username}/>
-            ))}
+                {messages.map((msg,index)=>(
+                    <Message key={index} msg={msg} currentUser={username}/>
+                ))}
             <InputBox sendMessage={sendMessage}/>
         </div>
           
