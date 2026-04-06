@@ -2,13 +2,11 @@ let users = [];
 
 export const addUser = (id, username) => {
   const cleanUsername = username?.trim();
-
   if (!cleanUsername) {
     return null;
   }
 
   users = users.filter((user) => user.id !== id);
-
   const user = { id, username: cleanUsername };
   users.push(user);
   return user;
